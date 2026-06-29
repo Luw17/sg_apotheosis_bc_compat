@@ -1,0 +1,24 @@
+{
+  "values": {
+    "silentgear:sword": "melee_weapon",
+    "silentgear:katana": "melee_weapon",
+    "silentgear:knife": "melee_weapon",
+    "silentgear:dagger": "melee_weapon",
+    "silentgear:machete": "heavy_weapon",
+    "silentgear:axe": "heavy_weapon",
+    "silentgear:pickaxe": "breaker",
+    "silentgear:shovel": "breaker",
+    "silentgear:paxel": "breaker",
+    "silentgear:hammer": "breaker",
+    "silentgear:excavator": "breaker",
+    "silentgear:hoe": "breaker",
+    "silentgear:mattock": "breaker",
+    "silentgear:bow": "bow",
+    "silentgear:crossbow": "crossbow",
+    "silentgear:shield": "shield",
+    "silentgear:helmet": "helmet",
+    "silentgear:chestplate": "chestplate",
+    "silentgear:leggings": "leggings",
+    "silentgear:boots": "boots"
+  }
+}
